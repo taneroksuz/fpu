@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="514" viewBox="0 0 820 514" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="820" height="514" fill="#ffffff"/>
+<rect x="330" y="40" width="160" height="400" rx="8" fill="#e8f0fb" stroke="#2c5aa0" stroke-width="2"/>
+<text x="410.0" y="240.0" text-anchor="middle" font-size="22" font-weight="bold" fill="#1d3d6e">fp_unit</text>
+<line x1="150" y1="70" x2="330" y2="70" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="140" y="75" text-anchor="end" font-size="15" fill="#222">clock</text>
+<line x1="150" y1="104" x2="330" y2="104" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="140" y="109" text-anchor="end" font-size="15" fill="#222">reset</text>
+<line x1="150" y1="138" x2="330" y2="138" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="140" y="143" text-anchor="end" font-size="15" fill="#222">clear</text>
+<line x1="150" y1="206" x2="330" y2="206" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="211" text-anchor="end" font-size="15" fill="#222">data1</text>
+<line x1="235.0" y1="213" x2="245.0" y2="199" stroke="#333" stroke-width="1.5"/>
+<text x="240.0" y="196" text-anchor="middle" font-size="12" fill="#555">64</text>
+<line x1="150" y1="240" x2="330" y2="240" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="245" text-anchor="end" font-size="15" fill="#222">data2</text>
+<line x1="235.0" y1="247" x2="245.0" y2="233" stroke="#333" stroke-width="1.5"/>
+<text x="240.0" y="230" text-anchor="middle" font-size="12" fill="#555">64</text>
+<line x1="150" y1="274" x2="330" y2="274" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="279" text-anchor="end" font-size="15" fill="#222">data3</text>
+<line x1="235.0" y1="281" x2="245.0" y2="267" stroke="#333" stroke-width="1.5"/>
+<text x="240.0" y="264" text-anchor="middle" font-size="12" fill="#555">64</text>
+<line x1="150" y1="308" x2="330" y2="308" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="313" text-anchor="end" font-size="15" fill="#222">op</text>
+<line x1="235.0" y1="315" x2="245.0" y2="301" stroke="#333" stroke-width="1.5"/>
+<text x="240.0" y="298" text-anchor="middle" font-size="12" fill="#555">20</text>
+<line x1="150" y1="342" x2="330" y2="342" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="347" text-anchor="end" font-size="15" fill="#222">fmt</text>
+<line x1="235.0" y1="349" x2="245.0" y2="335" stroke="#333" stroke-width="1.5"/>
+<text x="240.0" y="332" text-anchor="middle" font-size="12" fill="#555">2</text>
+<line x1="150" y1="376" x2="330" y2="376" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="140" y="381" text-anchor="end" font-size="15" fill="#222">rm</text>
+<line x1="235.0" y1="383" x2="245.0" y2="369" stroke="#333" stroke-width="1.5"/>
+<text x="240.0" y="366" text-anchor="middle" font-size="12" fill="#555">3</text>
+<line x1="150" y1="410" x2="330" y2="410" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="140" y="415" text-anchor="end" font-size="15" fill="#222">enable</text>
+<path d="M44,198 L36,198 L36,418 L44,418" fill="none" stroke="#2c5aa0" stroke-width="1.5"/>
+<text x="30" y="308.0" text-anchor="middle" font-size="13" fill="#2c5aa0" transform="rotate(-90 30 308.0)">fp_unit_i.fp_exe_i</text>
+<line x1="490" y1="206" x2="670" y2="206" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="680" y="211" text-anchor="start" font-size="15" fill="#222">result</text>
+<line x1="575.0" y1="213" x2="585.0" y2="199" stroke="#333" stroke-width="1.5"/>
+<text x="580.0" y="196" text-anchor="middle" font-size="12" fill="#555">64</text>
+<line x1="490" y1="240" x2="670" y2="240" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="680" y="245" text-anchor="start" font-size="15" fill="#222">flags</text>
+<line x1="575.0" y1="247" x2="585.0" y2="233" stroke="#333" stroke-width="1.5"/>
+<text x="580.0" y="230" text-anchor="middle" font-size="12" fill="#555">5</text>
+<line x1="490" y1="274" x2="670" y2="274" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="680" y="279" text-anchor="start" font-size="15" fill="#222">ready</text>
+<path d="M776,198 L784,198 L784,282 L776,282" fill="none" stroke="#2c5aa0" stroke-width="1.5"/>
+<text x="790" y="240.0" text-anchor="middle" font-size="13" fill="#2c5aa0" transform="rotate(90 790 240.0)">fp_unit_o.fp_exe_o</text>
+<text x="410.0" y="492" text-anchor="middle" font-size="12" fill="#555">op : fp_operation_type, fmt : 00 single, 01 double, rm : rounding mode, flags : NV DZ OF UF NX</text>
+</svg>

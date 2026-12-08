@@ -1,15 +1,18 @@
 #!/bin/bash
 set -e
 
+BUILD=${BUILD:-$(cd "$(dirname "$0")/.." && pwd)/build}
+mkdir -p "$BUILD/tools"
+
 sudo apt-get -y install git build-essential automake autoconf flex check llvm-dev pkg-config zlib1g-dev libdw-dev libffi-dev libzstd-dev
 
-if [ -d "$BASEDIR/tools/nvc" ]; then
-  rm -rf $BASEDIR/tools/nvc
+if [ -d "$BUILD/tools/nvc" ]; then
+  rm -rf $BUILD/tools/nvc
 fi
 
-git clone https://github.com/nickg/nvc.git $BASEDIR/tools/nvc
+git clone https://github.com/nickg/nvc.git $BUILD/tools/nvc
 
-cd $BASEDIR/tools/nvc
+cd $BUILD/tools/nvc
 
 ./autogen.sh
 
